@@ -2,13 +2,15 @@ import { Injectable } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { Observable } from 'rxjs';
 import { Department } from '../models/department.model';
-// import { environment } from 'src/environments/environment';
+import { environment } from '../../../../enviroment';
+
 
 @Injectable({
   providedIn: 'root'
 })
 export class DepartmentService {
-  private baseUrl = '' + '/departments';
+  // private baseUrl = environment + '/Department';
+  private baseUrl= 'https://localhost:44349/api/Department'
 
   constructor(private http: HttpClient) {}
 

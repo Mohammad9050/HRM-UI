@@ -15,15 +15,15 @@ departments: Department[] = [];
   constructor(private employeeService: DepartmentService) {}
 
   ngOnInit(): void {
-    // this.employeeService.getAll().subscribe({
-    //   next: (data) => {
-    //     this.departments = data;
-    //     this.loading = false;
-    //   },
-    //   error: (err) => {
-    //     console.error('Error loading departments', err);
-    //     this.loading = false;
-    //   }
-    // });
+    this.employeeService.getAll().subscribe({
+      next: (data) => {
+        this.departments = data;
+        this.loading = false;
+      },
+      // error: (err) => {
+      //   console.error('Error loading departments', err);
+      //   this.loading = false;
+      // }
+    });
   }
 }
